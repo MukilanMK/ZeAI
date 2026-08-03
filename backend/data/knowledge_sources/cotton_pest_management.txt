@@ -1,0 +1,38 @@
+Integrated Pest Management for Cotton
+
+Cotton is highly susceptible to sucking pests and bollworms across its growing
+season, and injudicious insecticide use is one of the leading causes of pest
+resistance and farmer input costs spiraling out of control. Integrated Pest
+Management (IPM) combines monitoring, cultural practices, biological control, and
+need-based chemical use rather than calendar-based spraying.
+
+Major pests: Bollworms (pink bollworm, American bollworm, spotted bollworm) bore into
+squares and bolls, causing direct yield loss; pink bollworm larvae are identified by
+"rosette flowers" (damaged, twisted flower petals). Sucking pests — aphids, whitefly,
+jassids, and thrips — cause leaf curling, yellowing, and transmit viral diseases;
+whitefly is also the vector for cotton leaf curl virus.
+
+Monitoring: Install pheromone traps (5 traps/hectare) for pink bollworm and American
+bollworm from 45 days after sowing to track moth activity; an average of 8-10 moths
+per trap per night signals the need for control action. Scout weekly for sucking
+pests by counting insects on 3 leaves (top, middle, bottom) per plant across 20
+plants; whitefly economic threshold is typically 8-10 adults per leaf.
+
+Cultural and biological control: Intercropping cotton with pigeon pea or maize as a
+trap crop reduces bollworm pressure by drawing pests away from the main crop.
+Conserving natural enemies (ladybird beetles, lacewings, spiders) by avoiding
+broad-spectrum insecticide sprays in early season is one of the most effective
+low-cost interventions. Neem-based formulations (azadirachtin 1500 ppm, 5 ml/litre)
+are effective against early-stage sucking pests and are compatible with organic
+certification.
+
+Chemical control (need-based only, after threshold is crossed): Rotate insecticide
+groups to delay resistance — do not use the same mode-of-action class in consecutive
+sprays. Always follow label dosage and pre-harvest interval; avoid spraying during
+flowering when pollinators are active, and preferably spray in the early morning or
+late evening.
+
+Sustainability note: Fields under IPM with pheromone trapping and biological control
+typically use 30-40% less insecticide than calendar-spray fields, with comparable
+yields — this is a strong candidate recommendation for cost-conscious and organic
+farmers alike.

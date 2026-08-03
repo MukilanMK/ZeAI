@@ -1,0 +1,50 @@
+Overview of Central Government Agricultural Schemes
+
+This is a general orientation to major central scheme categories; exact eligibility,
+benefit amounts, and application windows change over time and by state, so always
+confirm current details on the scheme's official portal or with the local
+agriculture department before advising a farmer to apply — figures here should be
+treated as illustrative of scheme structure, not as current guaranteed values.
+
+Income support: PM-KISAN (Pradhan Mantri Kisan Samman Nidhi) provides direct income
+support to landholding farmer families in fixed installments per year, paid directly
+to bank accounts via Direct Benefit Transfer (DBT). Eligibility is based on
+landholding records with the state; certain categories (e.g., institutional
+landholders, income-tax payers, and holders of constitutional posts) are typically
+excluded.
+
+Crop insurance: Pradhan Mantri Fasal Bima Yojana (PMFBY) provides insurance coverage
+and financial support to farmers in the event of crop failure due to natural
+calamities, pests, or diseases, with a farmer premium share that is a small,
+fixed percentage of the sum insured (varying by crop and season type), with the
+remainder subsidized by the government. Enrollment is typically tied to loanee
+farmers automatically through their bank, with an opt-out provision, while
+non-loanee farmers must apply voluntarily before the crop-specific cutoff date —
+missing the enrollment window is one of the most common reasons farmers miss
+coverage.
+
+Credit access: Kisan Credit Card (KCC) provides farmers short-term credit for
+crop production, post-harvest expenses, and working capital at concessional interest
+rates, with an additional interest subvention for prompt repayment. KCC has also been
+extended to cover animal husbandry and fisheries working capital needs in addition
+to crop loans.
+
+Irrigation and water: Pradhan Mantri Krishi Sinchayee Yojana (PMKSY), including its
+"Per Drop More Crop" component, provides capital subsidy support toward
+micro-irrigation (drip/sprinkler) infrastructure to improve water-use efficiency,
+alongside watershed development and irrigation source creation components.
+
+Soil health: The Soil Health Card scheme provides farmers a periodic report of their
+soil's nutrient status and crop-wise fertilizer recommendations, intended to reduce
+indiscriminate fertilizer use and support the balanced/integrated nutrient management
+practices described in the soil health knowledge base.
+
+Market access: e-NAM (National Agriculture Market) is an online trading platform
+linking existing mandis to give farmers access to a wider set of buyers and more
+transparent price discovery than a single local mandi alone.
+
+General guidance for the assistant: When a farmer asks about "a scheme for X," match
+their farmer type, state, and need (income support vs. insurance vs. credit vs.
+infrastructure) to the closest scheme category above, then direct them to the
+government_schemes database/API endpoint and official portal for current,
+location-specific details rather than quoting specific rupee figures from memory.

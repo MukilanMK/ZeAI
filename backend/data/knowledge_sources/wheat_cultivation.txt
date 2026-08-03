@@ -1,0 +1,37 @@
+Wheat Cultivation Guidelines
+
+Wheat is the principal rabi (winter) season crop across northern and central India,
+sown after the monsoon-season crop is harvested. It requires cool weather during
+growth and warmer temperatures at maturity, and grows well in well-drained loamy soils
+with pH 6.0-7.5.
+
+Sowing time and seed rate: Timely sowing is late October to mid-November for
+irrigated conditions in North India; sowing after late November ("late sown") reduces
+yield potential by roughly 1-1.5% per day of delay because grain filling shifts into
+hotter weather. Use a seed rate of 100 kg/ha for timely-sown irrigated wheat, increased
+to 125 kg/ha for late-sown conditions to compensate for reduced tillering. Row spacing
+of 20-22.5 cm is standard for irrigated wheat.
+
+Irrigation schedule: Wheat needs 4-6 irrigations depending on soil and rainfall. The
+crown root initiation stage (18-21 days after sowing) is the most critical — a single
+irrigation at this stage alone can secure a large share of potential yield if water is
+limited. Subsequent critical stages are tillering (40-45 days), jointing, flowering,
+and grain-filling/milk stage.
+
+Nutrient management: A common recommendation for irrigated wheat is 120:60:40 kg NPK
+per hectare. Apply full phosphorus, potassium, and half the nitrogen as basal dose at
+sowing; apply the remaining nitrogen in two split doses at first irrigation (crown
+root initiation) and second irrigation (tillering/jointing). Sulphur deficiency is
+increasingly common; 20-25 kg/ha sulphur (via gypsum) improves grain quality where
+soils test low.
+
+Common issues: Yellow rust (stripe rust) appears as yellow powdery stripes along leaf
+veins, favored by cool, humid weather — grow resistant varieties recommended for the
+region and monitor early in the season since it spreads rapidly. Termite damage is
+more common in light/sandy soils and under moisture stress; seed treatment before
+sowing is the standard preventive measure. Lodging (crop falling over) increases with
+excess nitrogen and dense canopies — avoid over-application of nitrogen, especially in
+high-fertility fields.
+
+Harvest when grains are hard and moisture content is around 20-25%, typically 110-140
+days after sowing depending on variety.

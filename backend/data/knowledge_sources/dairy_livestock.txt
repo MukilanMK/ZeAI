@@ -1,0 +1,37 @@
+Dairy Cattle Management for Smallholders
+
+Productive, healthy dairy animals depend on three pillars: balanced feeding, clean
+housing, and preventive health care. Smallholder dairy in India is typically
+1-5 animals (cows or buffaloes) stall-fed or semi-grazed, and marginal gains in each
+of these three areas compound into meaningfully higher milk yield and lower vet costs.
+
+Feeding: A lactating cow/buffalo needs a ration balancing dry fodder (paddy straw,
+wheat straw), green fodder (napier grass, maize fodder, legume fodder like berseem or
+lucerne), and concentrate feed (a mix of grains, oilcakes, and mineral mixture) in
+roughly a 1:1:0.5 ratio by weight for a cross-bred cow yielding 8-10 litres/day, with
+concentrate scaled up for higher-yielding animals (roughly 1 kg concentrate per 2.5
+litres of milk above maintenance). Green fodder alone is often deficient in energy for
+high yielders; dry fodder alone is deficient in protein — the combination matters more
+than any single feed. Always provide clean drinking water ad libitum (a lactating cow
+can drink 60-80 litres/day) and a mineral mixture (30-50 g/day) to prevent deficiency
+disorders like milk fever and reduced fertility.
+
+Housing: Provide 3.5-4 sq. m of covered space per adult animal with good ventilation
+and a slightly sloped, non-slip floor for drainage and hygiene. Overcrowded, poorly
+ventilated housing is strongly associated with higher mastitis and respiratory disease
+incidence. Shade and adequate water access are critical in summer — heat stress
+directly reduces milk yield and conception rates.
+
+Health management: Deworming every 3-4 months and vaccination against Foot-and-Mouth
+Disease (FMD, biannually) and Haemorrhagic Septicemia (HS, annually before monsoon)
+are the baseline preventive schedule recommended for smallholder herds. Mastitis
+(udder inflammation, often from poor hygiene during milking) is the most common
+production-limiting disease — clean the udder before milking, use the same order of
+teats each time, and consult a veterinarian at the first sign of abnormal milk (clots,
+discoloration) rather than waiting.
+
+Breeding: Artificial Insemination (AI) with proven bull semen, available through
+state veterinary/AI centers, is the recommended breeding method for genetic
+improvement over natural service, particularly for upgrading local breeds toward
+higher milk yield. Optimal calving interval target is 13-14 months; longer intervals
+indicate a fertility or nutrition problem worth investigating.

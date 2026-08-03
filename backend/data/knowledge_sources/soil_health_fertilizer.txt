@@ -1,0 +1,41 @@
+Soil Health Management and Fertilizer Application
+
+Balanced fertilization starts with soil testing, not guesswork. A soil test every 2-3
+years reports pH, organic carbon, and available nitrogen (N), phosphorus (P),
+potassium (K), plus secondary/micronutrients (sulphur, zinc, boron, iron). Applying
+fertilizer without a soil test frequently over-applies phosphorus and potassium (which
+accumulate in soil) while under-applying micronutrients, silently capping yields.
+
+Interpreting soil test ratings: Organic carbon below 0.5% is considered low and
+signals a need for organic matter addition (farmyard manure, compost, green manure)
+independent of chemical fertilizer decisions, since organic carbon drives water
+retention, microbial activity, and nutrient buffering. Available nitrogen below 280
+kg/ha, phosphorus below 10 kg/ha, and potassium below 108 kg/ha are generally rated
+low for most field crops, warranting the higher end of the crop's recommended dose.
+
+Balanced NPK principle: Nitrogen drives vegetative growth and is the most commonly
+over-applied nutrient, contributing to lodging, pest susceptibility, and groundwater
+nitrate pollution when excessive. Phosphorus supports root development and is best
+applied fully as basal dose since it is immobile in soil. Potassium improves disease
+resistance, water-use efficiency, and grain/fruit quality, and is frequently
+under-applied relative to nitrogen — a skewed N:P:K ratio (e.g., very high N relative
+to K) is a common, avoidable cause of poor stress tolerance in crops.
+
+Organic matter and biofertilizers: Farmyard manure (FYM) or compost at 5-10 tonnes/ha
+improves soil structure, water holding capacity, and micronutrient availability, and
+should be viewed as complementary to, not a replacement for, need-based chemical
+fertilizer on nutrient-depleted soils. Biofertilizers such as Rhizobium (for legumes),
+Azospirillum (for cereals), and phosphate-solubilizing bacteria (PSB) can reduce
+chemical fertilizer requirement by 15-25% when used as seed treatment or soil
+application alongside reduced chemical doses — this is the basis of the Integrated
+Nutrient Management (INM) approach recommended for sustainable yield.
+
+Micronutrient deficiencies: Zinc deficiency (visible as interveinal chlorosis and
+stunted growth, common in rice and wheat on alkaline/calcareous soils) is corrected
+with 25 kg/ha zinc sulphate every 2-3 cropping cycles. Boron deficiency affects
+flowering and fruit set in oilseeds, cotton, and fruit crops and is corrected with
+foliar spray of borax (0.2%) at flowering.
+
+General guidance: Split nitrogen application (2-3 doses timed to crop growth stages)
+consistently outperforms single basal application in both yield and nitrogen-use
+efficiency across nearly all field crops.

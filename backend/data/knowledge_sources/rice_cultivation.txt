@@ -1,0 +1,36 @@
+Rice (Paddy) Cultivation Best Practices
+
+Rice is a kharif-season crop in most of India, though irrigated regions also grow a
+rabi/summer crop. It performs best in clayey or clay-loam soils that hold water well,
+with a pH range of 5.5 to 6.5. Land should be puddled (wet-tilled) two to three times
+to reduce percolation loss and suppress weeds before transplanting.
+
+Nursery and transplanting: Raise a wet nursery using 40-50 kg of seed per hectare of
+main field. Seedlings are ready for transplanting at 20-25 days old. Transplant at a
+spacing of 20 cm x 15 cm with 2-3 seedlings per hill for high-yielding varieties, or
+use the System of Rice Intensification (SRI) method with single 8-12 day old seedlings
+at wider 25 cm x 25 cm spacing to reduce seed use and improve tillering.
+
+Water management: Maintain 2-5 cm standing water from transplanting through the
+tillering stage. Alternate Wetting and Drying (AWD) — allowing the field to dry until
+water recedes about 15 cm below the surface before re-flooding — can cut irrigation
+water use by 15-30% with minimal yield penalty, and is a recommended sustainable
+practice, especially in water-scarce or borewell-irrigated areas. Drain the field
+completely 7-10 days before harvest.
+
+Nutrient management: A general recommendation for high-yielding varieties is
+120:60:60 kg NPK per hectare, split as: full phosphorus and potassium plus one-third
+nitrogen as basal dose at transplanting; one-third nitrogen at active tillering
+(20-25 days after transplanting); and the remaining one-third nitrogen at panicle
+initiation (40-45 days after transplanting). Apply zinc sulphate at 25 kg/ha if soil
+test indicates zinc deficiency, common in intensively irrigated rice soils.
+
+Common issues: Blast (fungal, shows as spindle-shaped lesions on leaves) is favored by
+high nitrogen and humid conditions — avoid excess nitrogen and ensure balanced
+potassium. Brown planthopper outbreaks are linked to excessive nitrogen and continuous
+flooding; AWD water management also helps suppress this pest by disrupting its
+lifecycle. Bacterial leaf blight spreads through irrigation water in fields with
+standing water and wounded leaves — avoid clipping seedling tips during transplanting
+in blight-prone areas.
+
+Harvest at 80-85% grain maturity (golden-yellow husk) to minimize shattering losses.

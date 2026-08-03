@@ -1,0 +1,82 @@
+[
+  {
+    "file": "rice_cultivation.txt",
+    "title": "Rice (Paddy) Cultivation Best Practices",
+    "source_org": "TNAU",
+    "category": "crop",
+    "language": "en",
+    "summary": "Land preparation, spacing, nutrient and water management for irrigated rice."
+  },
+  {
+    "file": "wheat_cultivation.txt",
+    "title": "Wheat Cultivation Guidelines",
+    "source_org": "ICAR",
+    "category": "crop",
+    "language": "en",
+    "summary": "Sowing time, seed rate, irrigation schedule and fertilizer dose for wheat."
+  },
+  {
+    "file": "cotton_pest_management.txt",
+    "title": "Integrated Pest Management for Cotton",
+    "source_org": "ICAR",
+    "category": "disease",
+    "language": "en",
+    "summary": "Common cotton pests, identification, and IPM-based control measures."
+  },
+  {
+    "file": "soil_health_fertilizer.txt",
+    "title": "Soil Health Management and Fertilizer Application",
+    "source_org": "TNAU",
+    "category": "soil",
+    "language": "en",
+    "summary": "Soil testing, macro/micronutrient management, and balanced fertilizer use."
+  },
+  {
+    "file": "organic_farming.txt",
+    "title": "Organic Farming Practices and Certification",
+    "source_org": "ICAR",
+    "category": "sustainability",
+    "language": "en",
+    "summary": "Principles of organic farming, composting methods, and biofertilizers."
+  },
+  {
+    "file": "drip_irrigation.txt",
+    "title": "Micro-Irrigation: Drip and Sprinkler Systems",
+    "source_org": "TNAU",
+    "category": "crop",
+    "language": "en",
+    "summary": "Water-saving irrigation methods and suitability by crop and soil type."
+  },
+  {
+    "file": "dairy_livestock.txt",
+    "title": "Dairy Cattle Management for Smallholders",
+    "source_org": "KVK",
+    "category": "livestock",
+    "language": "en",
+    "summary": "Feeding, housing, and health management practices for dairy cattle."
+  },
+  {
+    "file": "goat_poultry_beekeeping.txt",
+    "title": "Goat, Poultry and Beekeeping Advisory",
+    "source_org": "KVK",
+    "category": "livestock",
+    "language": "en",
+    "summary": "Basic husbandry practices for goat rearing, backyard poultry, and beekeeping."
+  },
+  {
+    "file": "government_schemes_overview.txt",
+    "title": "Overview of Central Government Agricultural Schemes",
+    "source_org": "Government",
+    "category": "scheme",
+    "language": "en",
+    "summary": "Summary of major central schemes for income support, insurance, and credit."
+  },
+  {
+    "file": "integrated_nutrient_pest_management.txt",
+    "title": "Integrated Nutrient and Pest Management (INM/IPM)",
+    "source_org": "ICAR",
+    "category": "sustainability",
+    "language": "en",
+    "summary": "Balancing organic and chemical inputs for sustainable yield and soil health."
+  }
+]

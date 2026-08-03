@@ -1,0 +1,44 @@
+Organic Farming Practices and Certification
+
+Organic farming excludes synthetic fertilizers, synthetic pesticides, and genetically
+modified seed, relying instead on biological processes — composting, crop rotation,
+biological pest control, and green manuring — to maintain soil fertility and manage
+pests. It typically requires a 2-3 year transition period before land and produce can
+be certified organic, during which yields may temporarily dip 10-20% as soil biology
+rebuilds, before often recovering to near-conventional levels with improved
+resilience to drought and pest pressure.
+
+Composting methods: NADEP composting (a brick/mud tank method) and vermicomposting
+(using earthworms, typically Eisenia fetida) are the two most widely adopted
+on-farm composting techniques. Vermicompost is nutrient-richer (higher available N,
+P, K in a plant-ready form) and faster (60-90 days vs 90-120 days for NADEP), but
+requires more careful moisture and temperature management. Both convert crop
+residue, farm waste, and cattle dung into stable, nutrient-rich organic manure and
+directly reduce dependence on purchased chemical fertilizer.
+
+Biofertilizers and biopesticides: Panchagavya (a fermented mixture of cow dung, cow
+urine, milk, curd, and ghee) and Jeevamrutham (fermented cow dung, urine, jaggery,
+pulse flour, and soil) are traditional liquid formulations used as foliar sprays and
+soil drenches to boost microbial activity and plant vigor; they are widely used in
+natural/organic farming systems in India. Neem-based biopesticides (neem oil,
+neem seed kernel extract) and Trichoderma-based biofungicides (for soil-borne
+disease suppression) are the standard organic-compatible pest and disease management
+tools.
+
+Crop rotation and intercropping: Rotating cereals with legumes (e.g., rice-pulse,
+cotton-pigeon pea) replenishes soil nitrogen through legume nitrogen fixation and
+breaks pest/disease cycles that build up under continuous monocropping. Intercropping
+also improves land-use efficiency and provides a risk buffer if one crop underperforms.
+
+Certification pathway (India): Organic certification in India follows either the
+National Programme for Organic Production (NPOP, for export/formal certification,
+third-party audited) or the Participatory Guarantee System (PGS-India, a
+peer-review-based, lower-cost system suited to smallholders selling in local/domestic
+markets). PGS-India is generally the more accessible starting point for small and
+marginal farmers due to lower documentation and cost burden.
+
+Economics: Organic produce commands a price premium (often 20-40% above conventional)
+in accessible markets, but input costs are typically lower after the transition
+period; farmers should weigh market access to organic buyers before committing to
+full conversion, since premium realization depends heavily on having a certified
+buyer or local organic market, not on certification alone.

@@ -1,0 +1,39 @@
+Micro-Irrigation: Drip and Sprinkler Systems
+
+Micro-irrigation delivers water directly to the root zone (drip) or as a controlled
+spray (sprinkler), in contrast to flood/furrow irrigation which wets the entire field
+surface. Drip irrigation typically achieves 90-95% water-use efficiency versus
+40-60% for flood irrigation, translating to 30-50% water savings for the same or
+better yield in row and orchard crops.
+
+Suitability by crop: Drip irrigation is highly effective for row crops with defined
+plant spacing — cotton, sugarcane, vegetables (tomato, brinjal, chilli), and
+horticultural/orchard crops (banana, grapes, pomegranate, mango, coconut) — where
+laterals can be laid along plant rows. It is less naturally suited to closely and
+densely broadcast-sown crops like paddy rice grown under continuous flooding, though
+drip is increasingly used for aerobic (non-flooded) rice cultivation. Sprinkler
+irrigation suits closely spaced field crops (wheat, groundnut, pulses) and undulating
+land where drip laterals are impractical.
+
+Suitability by soil: Drip irrigation performs best in medium to heavy soils (loam to
+clay-loam) where lateral water spread is adequate; in very sandy soils, water moves
+mostly downward with limited lateral spread, requiring closer emitter spacing.
+Sprinkler is more forgiving of soil texture but loses more water to evaporation and
+wind drift than drip, especially in hot, windy conditions.
+
+Fertigation: Drip systems allow fertigation — dissolving water-soluble fertilizer and
+delivering it through the drip network — which improves nutrient-use efficiency
+significantly (often 90%+ vs 30-50% for soil-applied fertilizer) since nutrients are
+delivered directly to the active root zone in small, frequent doses matched to crop
+uptake, reducing both fertilizer cost and leaching losses.
+
+Government support: Micro-irrigation is a priority area under central and state
+schemes (see Per Drop More Crop under PMKSY) offering capital subsidy toward drip and
+sprinkler system installation for eligible farmers — subsidy percentages vary by
+state and farmer category and should be confirmed with the local agriculture
+department, as scheme parameters change year to year.
+
+Maintenance: Drip emitters are prone to clogging from sediment, algae, or mineral
+precipitation in hard water; a sand/screen filter at the system head and periodic
+acid or chlorine flushing (per manufacturer guidance) are essential to sustain
+uniform water application over the system's lifetime.

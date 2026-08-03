@@ -1,0 +1,42 @@
+Integrated Nutrient and Pest Management (INM/IPM)
+
+Neither a fully chemical-intensive approach nor a fully organic approach is
+universally optimal for every farmer — the right choice depends on soil condition,
+water availability, market access, risk tolerance, and transition capacity. Integrated
+approaches (INM for nutrients, IPM for pests) blend organic and chemical/synthetic
+inputs deliberately, using each where it is most effective, and are the basis for
+this platform's "integrated" recommendation category sitting between "organic" and
+"chemical."
+
+Integrated Nutrient Management (INM): Combines organic sources (farmyard manure,
+compost, green manure, biofertilizers) with chemical fertilizer at a reduced,
+need-based rate guided by soil testing. Typical INM guidance is to meet 25-50% of
+crop nitrogen requirement from organic sources and biofertilizers, with the balance
+from chemical fertilizer — this reduces chemical input cost and improves long-term
+soil health (organic matter, microbial activity) compared to chemical-only regimes,
+while avoiding the yield risk and multi-year transition period of a fully organic
+conversion.
+
+Integrated Pest Management (IPM): Prioritizes prevention and monitoring (resistant
+varieties, crop rotation, field sanitation, pheromone traps) first, biological and
+botanical control (neem-based biopesticides, natural predator conservation) second,
+and chemical pesticides only as a need-based, threshold-triggered last resort rather
+than a routine calendar spray. This sequencing reduces both input cost and the
+resistance-buildup problem that comes from repeated chemical-only pest control.
+
+When to recommend organic vs. chemical vs. integrated: Recommend organic when the
+farmer explicitly wants certification/premium market access, has adequate labor for
+composting, and can absorb a transition-period yield dip. Recommend chemical
+(need-based, not blanket) when soil nutrient deficiency is severe and immediate yield
+recovery is the priority, such as a first season on badly degraded soil, but pair it
+with a soil-building plan. Recommend integrated as the default for most conventional
+smallholders — it is the most broadly applicable middle path,
+delivering meaningful sustainability score improvement without requiring a full
+organic transition or its associated risk.
+
+Sustainability scoring inputs: A practice mix that includes soil testing before
+fertilizer application, split/staged nitrogen application, any biofertilizer or
+organic matter input, pest monitoring before spraying, and water-efficient irrigation
+(drip/AWD) all contribute positively to a sustainability score, independent of
+whether the overall system is labeled organic, chemical, or integrated — sustainable
+practice is a spectrum of specific decisions, not just a single label.
